@@ -3,7 +3,7 @@ services:
     name: verdora-api
     runtime: python
     region: singapore
-    plan: starter
+    plan: free
     rootDir: backend
     buildCommand: pip install --upgrade pip && pip install -r requirements.txt
     startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
@@ -62,7 +62,7 @@ services:
 
 databases:
   - name: verdora-postgres
-    plan: basic-256mb
+    plan: free
     region: singapore
     databaseName: verdora
     user: verdora_user
