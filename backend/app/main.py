@@ -58,6 +58,17 @@ app.add_exception_handler(RequestValidationError, validation_error_handler)
 app.add_exception_handler(Exception, unhandled_error_handler)
 
 
+@app.get("/", tags=["Health"])
+def root():
+    return {
+        "status": "online",
+        "service": settings.APP_NAME,
+        "health": "/health",
+        "docs": "/api/docs",
+        "api_prefix": settings.API_V1_PREFIX,
+    }
+
+
 @app.get("/health", tags=["Health"])
 def health_check():
     return {
