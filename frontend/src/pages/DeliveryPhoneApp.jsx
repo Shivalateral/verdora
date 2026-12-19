@@ -57,7 +57,7 @@ function PhoneShell({ children, bottomNav, rightSlot }) {
                 <Truck className="w-4 h-4" />
               </div>
               <div>
-                <p className="font-display text-sm font-bold leading-none">VERDORA FLEET</p>
+                <p className="font-display text-sm font-bold leading-none">REALONE FLEET</p>
                 <p className="text-[10px] text-sage-300 flex items-center gap-1 mt-0.5">
                   <Smartphone className="w-3 h-3 text-citrus-400" /> Hyderabad Delivery OS
                 </p>

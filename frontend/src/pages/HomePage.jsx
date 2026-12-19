@@ -33,7 +33,7 @@ import { useToast } from '@/context/ToastContext';
 
 const FAQS = [
   {
-    q: 'Where does Verdora currently deliver?',
+    q: 'Where does RealOne Grocery currently deliver?',
     a: 'We dispatch exclusively from our Jubilee Hills Hub (500033) across Hyderabad PIN codes starting with 500. Keeping our circle small lets us pack greens, fruits, and chilled cuts without long warehouse waits.',
   },
   {
@@ -606,7 +606,7 @@ export function HomePage() {
               One local hub. Real people checking your basket.
             </h2>
             <p className="text-sm sm:text-base text-charcoal-700 leading-relaxed">
-              We don’t hide behind fake countdown timers or inflated MRP tags. When you order from Verdora, you see our actual live stock, exact INR totals, IST timestamps on every status change, and a real QR code that protects your doorstep handover.
+              We don’t hide behind fake countdown timers or inflated MRP tags. When you order from RealOne Grocery, you see our actual live stock, exact INR totals, IST timestamps on every status change, and a real QR code that protects your doorstep handover.
             </p>
 
             <div className="p-5 rounded-3xl bg-white border border-forest-900/10 soft-card-shadow space-y-3">
@@ -616,7 +616,7 @@ export function HomePage() {
                 </div>
                 <div>
                   <p className="font-bold text-sm">Have a question about an item?</p>
-                  <p className="text-xs text-charcoal-700">Ask the Verdora Assistant in the bottom corner anytime.</p>
+                  <p className="text-xs text-charcoal-700">Ask the Grocery Assistant in the bottom corner anytime.</p>
                 </div>
               </div>
               <div className="flex flex-wrap gap-3 pt-1">

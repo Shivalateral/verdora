@@ -54,7 +54,7 @@ export function Navbar() {
     staleTime: 60_000,
   });
 
-  const brandName = settingsData?.settings?.business_name || 'VERDORA';
+  const brandName = settingsData?.settings?.business_name || 'REALONE GROCERY';
   const currentParams = new URLSearchParams(location.search);
   const activeCategory = location.pathname === '/products' ? currentParams.get('category') : undefined;
 

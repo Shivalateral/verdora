@@ -10,7 +10,7 @@ export function Footer() {
   const handleSubscribe = (e) => {
     e.preventDefault();
     if (!email.trim()) return;
-    showToast('Subscribed to Verdora harvest dispatches!');
+    showToast('Subscribed to RealOne Grocery harvest dispatches!');
     setEmail('');
   };
 
@@ -23,7 +23,7 @@ export function Footer() {
               <div className="w-9 h-9 rounded-xl bg-forest-800 flex items-center justify-center">
                 <Leaf className="w-5 h-5 text-citrus-400" />
               </div>
-              <span className="font-display text-xl font-bold text-cream-50">VERDORA</span>
+              <span className="font-display text-xl font-bold text-cream-50">REALONE GROCERY</span>
             </div>
             <p className="text-sm text-sage-200 leading-relaxed">
               Thoughtfully sourced groceries for Hyderabad homes — packed at our Jubilee Hills hub with live stock checks, chilled zones, and QR-verified doorstep handover.
@@ -85,7 +85,7 @@ export function Footer() {
         </div>
 
         <div className="border-t border-forest-800 mt-12 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-sage-300">
-          <p>© {new Date().getFullYear()} VERDORA Commerce Platform. Prices in INR (₹).</p>
+          <p>© {new Date().getFullYear()} REALONE GROCERY. Prices in INR (₹).</p>
           <p>Timezone: Asia/Kolkata • Razorpay Test Mode & COD Supported</p>
         </div>
       </div>

@@ -423,7 +423,7 @@ export function AdminCommandApp() {
   if (loading) {
     return (
       <div className="min-h-screen bg-forest-950 text-cream-50 flex items-center justify-center text-sm font-medium">
-        Loading Verdora Command Center...
+        Loading RealOne Grocery Command Center...
       </div>
     );
   }
@@ -467,7 +467,7 @@ export function AdminCommandApp() {
             <Leaf className="w-5 h-5 text-citrus-400" />
           </div>
           <div>
-            <span className="font-display text-base font-bold leading-none block">VERDORA</span>
+            <span className="font-display text-base font-bold leading-none block">REALONE</span>
             <span className="text-[10px] uppercase tracking-widest text-citrus-400 font-semibold">Command OS</span>
           </div>
         </div>

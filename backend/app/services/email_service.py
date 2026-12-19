@@ -80,13 +80,13 @@ def generate_invoice_html(order, customer_name: str = "Valued Customer") -> str:
 <html lang="en-IN">
 <head>
   <meta charset="utf-8" />
-  <title>VERDORA Tax Invoice - {order.order_number}</title>
+  <title>REALONE GROCERY Tax Invoice - {order.order_number}</title>
 </head>
 <body style="font-family:'Plus Jakarta Sans',Arial,sans-serif;background:#fdfcf9;color:#161817;padding:32px;">
   <div style="max-width:720px;margin:0 auto;background:#ffffff;border:1px solid #dce5df;border-radius:18px;padding:32px;">
     <div style="display:flex;justify-content:space-between;align-items:flex-start;border-bottom:2px solid #142a20;padding-bottom:20px;">
       <div>
-        <h1 style="margin:0;color:#142a20;font-size:26px;">VERDORA</h1>
+        <h1 style="margin:0;color:#142a20;font-size:26px;">REALONE GROCERY</h1>
         <p style="margin:4px 0 0;font-size:12px;color:#427f5f;">Road No. 36, Jubilee Hills, Hyderabad, Telangana 500033</p>
         <p style="margin:2px 0 0;font-size:12px;color:#4b5563;">GSTIN: 36VERDORA001Z5 • care@verdora.in</p>
       </div>
@@ -178,7 +178,7 @@ def send_email_with_status(to_email: str, subject: str, html_body: str) -> tuple
             from email.mime.text import MIMEText
             msg = MIMEText(html_body, "html", "utf-8")
             msg["Subject"] = subject
-            msg["From"] = f"VERDORA <{settings.SMTP_USER}>"
+            msg["From"] = f"REALONE GROCERY <{settings.SMTP_USER}>"
             msg["To"] = to_email
             with smtplib.SMTP(settings.SMTP_HOST, settings.SMTP_PORT, timeout=8) as server:
                 server.starttls()

@@ -10,7 +10,7 @@ const INITIAL_MESSAGES = [
   {
     id: 'welcome',
     sender: 'bot',
-    text: "Hello! I'm VERDORA_ASSISTANT. Ask me to find fresh groceries, compare prices, check active offers, or track your latest order.",
+    text: "Hello! I'm your RealOne Grocery Assistant. Ask me to find fresh groceries, compare prices, check active offers, or track your latest order.",
     timestamp: new Date().toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit' }),
     suggested_questions: [
       'Show me fresh vegetables',
@@ -71,7 +71,7 @@ export function VerdoraAssistant() {
         {
           id: `err-${Date.now()}`,
           sender: 'bot',
-          text: 'Sorry, I had trouble reaching the Verdora catalogue service. Please try again.',
+          text: 'Sorry, I had trouble reaching the RealOne Grocery catalogue service. Please try again.',
           timestamp: new Date().toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit' }),
         },
       ]);
@@ -86,10 +86,10 @@ export function VerdoraAssistant() {
       <button
         onClick={() => setOpen((v) => !v)}
         className="fixed bottom-5 left-5 z-40 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-forest-900 text-cream-50 shadow-2xl border border-sage-400/30 hover:bg-forest-800 transition"
-        aria-label="Open VERDORA_ASSISTANT"
+        aria-label="Open RealOne Grocery Assistant"
       >
         <Sparkles className="w-4 h-4 text-citrus-400" />
-        <span className="text-xs font-bold hidden sm:inline">Verdora Assistant</span>
+        <span className="text-xs font-bold hidden sm:inline">Grocery Assistant</span>
         <MessageCircle className="w-4 h-4 sm:hidden" />
       </button>
 
@@ -108,7 +108,7 @@ export function VerdoraAssistant() {
                   <Sparkles className="w-4 h-4 text-citrus-400" />
                 </div>
                 <div>
-                  <p className="text-xs font-bold tracking-wide">VERDORA_ASSISTANT</p>
+                  <p className="text-xs font-bold tracking-wide">REALONE ASSISTANT</p>
                   <p className="text-[10px] text-sage-300">Live Catalogue & Order Helper</p>
                 </div>
               </div>
@@ -209,7 +209,7 @@ export function VerdoraAssistant() {
 
               {typing && (
                 <div className="inline-flex items-center gap-1 px-3 py-2 rounded-2xl bg-white border border-forest-900/10 text-xs text-charcoal-700">
-                  <span className="animate-pulse">Checking Verdora catalogue...</span>
+                  <span className="animate-pulse">Checking RealOne Grocery catalogue...</span>
                 </div>
               )}
             </div>

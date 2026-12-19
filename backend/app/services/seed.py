@@ -74,7 +74,7 @@ def seed_database(db: Session) -> None:
 
     # 2. Business Settings
     db.add(BusinessSetting(
-        business_name="VERDORA",
+        business_name="REALONE GROCERY",
         tagline="Farm-Fresh Groceries & Artisanal Staples",
         support_email="care@verdora.in",
         support_phone="+91 40 4123 9800",
