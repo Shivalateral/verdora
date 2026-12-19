@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: "Plus Jakarta Sans", "DM Sans", system-ui, sans-serif;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background: rgba(192, 217, 202, 0.75);
+    color: #0b1912;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.glass-surface {
+  background: rgba(253, 252, 249, 0.86);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.editorial-shadow {
+  box-shadow:
+    0 20px 50px -18px rgba(11, 25, 18, 0.16),
+    0 4px 12px -4px rgba(11, 25, 18, 0.06);
+}
+
+.soft-card-shadow {
+  box-shadow: 0 8px 30px -14px rgba(20, 42, 32, 0.1);
+}
+
+.warm-paper {
+  background-color: #f9f6ef;
+  background-image:
+    radial-gradient(rgba(20, 42, 32, 0.035) 1px, transparent 1px),
+    radial-gradient(rgba(234, 179, 8, 0.04) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+.hero-grain {
+  background-image: radial-gradient(rgba(253, 252, 249, 0.06) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@keyframes verdora-float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes verdora-float-delayed {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+@keyframes verdora-pulse-soft {
+  0%, 100% {
+    opacity: 0.7;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes verdora-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-verdora-float {
+  animation: verdora-float 6.5s ease-in-out infinite;
+}
+
+.animate-verdora-float-delayed {
+  animation: verdora-float-delayed 7.8s ease-in-out infinite 0.8s;
+}
+
+.animate-verdora-pulse-soft {
+  animation: verdora-pulse-soft 3.4s ease-in-out infinite;
+}
+
+.animate-verdora-marquee {
+  display: flex;
+  width: max-content;
+  animation: verdora-marquee 34s linear infinite;
+}
+
+.animate-verdora-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-verdora-float,
+  .animate-verdora-float-delayed,
+  .animate-verdora-pulse-soft,
+  .animate-verdora-marquee {
+    animation: none;
+  }
+}
