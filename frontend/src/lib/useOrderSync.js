@@ -1,14 +1,13 @@
 import { useEffect, useRef, useState } from 'react';
-import { getAccessToken } from '@/lib/api';
+import { API_BASE, getAccessToken } from '@/lib/api';
 
 function buildWebSocketUrl(token) {
-  const apiBase = import.meta.env.VITE_API_BASE_URL || '';
-  if (apiBase.startsWith('http://') || apiBase.startsWith('https://')) {
-    const wsBase = apiBase.replace(/^http/, 'ws').replace(/\/$/, '');
+  if (API_BASE.startsWith('http://') || API_BASE.startsWith('https://')) {
+    const wsBase = API_BASE.replace(/^http/, 'ws').replace(/\/$/, '');
     return `${wsBase}/ws/orders?token=${encodeURIComponent(token)}`;
   }
   const proto = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
-  return `${proto}//${window.location.host}/api/v1/ws/orders?token=${encodeURIComponent(token)}`;
+  return `${proto}//${window.location.host}${API_BASE}/ws/orders?token=${encodeURIComponent(token)}`;
 }
 
 /**

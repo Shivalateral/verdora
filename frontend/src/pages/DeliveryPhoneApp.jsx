@@ -8,11 +8,9 @@ import {
 } from 'lucide-react';
 import { useAuth } from '@/context/AuthContext';
 import { useToast } from '@/context/ToastContext';
-import { apiRequest } from '@/lib/api';
+import { API_BASE, apiRequest } from '@/lib/api';
 import { useOrderSync } from '@/lib/useOrderSync';
 import { formatINR, formatDateTimeIST } from '@/lib/format';
-
-const API_BASE = import.meta.env.VITE_API_BASE_URL || '/api/v1';
 const HUB_ADDRESS = 'Road No. 36, Jubilee Hills, Hyderabad, Telangana 500033';
 const HUB_PHONE = '+914041239800';
 const PAYOUT_PER_DELIVERY_INR = 45; // Configured Verdora partner base payout per completed drop

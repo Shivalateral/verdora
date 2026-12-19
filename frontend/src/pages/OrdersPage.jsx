@@ -3,7 +3,7 @@ import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { useQuery } from '@tanstack/react-query';
 import { CheckCircle2, Package, ArrowLeft, Printer, XCircle, Download, QrCode, Mail } from 'lucide-react';
 import { QRCodeSVG } from 'qrcode.react';
-import { apiRequest, getAccessToken } from '@/lib/api';
+import { API_BASE, apiRequest, getAccessToken } from '@/lib/api';
 import { formatDateTimeIST, formatINR, statusLabel } from '@/lib/format';
 import { useOrderSync } from '@/lib/useOrderSync';
 import { useToast } from '@/context/ToastContext';
@@ -132,7 +132,7 @@ export function OrderDetailPage() {
 
   const handleDownloadInvoice = async () => {
     try {
-      const base = import.meta.env.VITE_API_BASE_URL || '/api/v1';
+      const base = API_BASE;
       const res = await fetch(`${base}/orders/${order.id}/invoice`, {
         headers: { Authorization: `Bearer ${getAccessToken()}` },
       });

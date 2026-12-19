@@ -1,4 +1,12 @@
-const API_BASE = import.meta.env.VITE_API_BASE_URL || '/api/v1';
+function normalizeApiBase(raw) {
+  const clean = (raw || '/api/v1').trim().replace(/\/+$/, '');
+  if (clean.startsWith('http://') || clean.startsWith('https://')) {
+    return clean.endsWith('/api/v1') ? clean : `${clean}/api/v1`;
+  }
+  return clean;
+}
+
+export const API_BASE = normalizeApiBase(import.meta.env.VITE_API_BASE_URL);
 const PORTAL_MODE = import.meta.env.VITE_PORTAL_MODE || 'buyer';
 const ACCESS_KEY = `verdora_access_token_${PORTAL_MODE}`;
 const REFRESH_KEY = `verdora_refresh_token_${PORTAL_MODE}`;
